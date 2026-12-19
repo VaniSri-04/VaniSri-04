@@ -1,13 +1,7 @@
 <!-- ================= HEADER ================= -->
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:100B2E,30:35205C,65:124E55,100:B08D57&height=230&section=header&text=Vani%20Sri%20Vuppuluri&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=AI%20%26%20DATA%20SCIENCE%20%7C%20COMPUTER%20SCIENCE%20GRADUATE&descSize=15&descAlignY=60)
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=B08D57&center=true&vCenter=true&width=650&lines=Building+Intelligent+Solutions;Exploring+Agentic+AI+%26+Generative+AI;Data+Science+%7C+Machine+Learning+%7C+SQL;Connecting+Technology+with+Business+Problems" alt="Typing animation"/>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:100B2E,30:35205C,65:124E55,100:B08D57&amp;height=230&amp;section=header&amp;text=Vani%20Sri%20Vuppuluri&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;animation=twinkling&amp;desc=AI%20%26%20DATA%20SCIENCE%20%7C%20COMPUTER%20SCIENCE%20GRADUATE&amp;descSize=15&amp;descAlignY=60" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:100B2E,30:35205C,65:124E55,100:B08D57&amp;height=230&amp;section=header&amp;text=Vani%20Sri%20Vuppuluri&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;animation=fadeIn" width="100%" alt="Vani Sri Vuppuluri Header"/>
 </p>
 
 <p align="center">

@@ -1,180 +1,163 @@
 
-<!-- Animated Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:713b3b,50:c65d36,100:e9b949&height=210&section=header&text=Vani%20Sri%20Vuppuluri&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Building%20Intelligent%20Solutions&descAlignY=60&descSize=16" width="100%"/>
-</p>
-
-<!-- Typing Animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=C65D36&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence+%26+Data+Science;Building+AI-Powered+Applications;Turning+Business+Problems+into+Data-Driven+Solutions;Exploring+RAG+%26+Multi-Agent+Systems;Python+%7C+SQL+%7C+Machine+Learning" alt="Typing SVG"/>
-</p>
+<!-- ================= HEADER ================= -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VaniSri-04&label=Profile%20Views&color=c65d36&style=flat-square" alt="Profile Views"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:292821,50:713b3b,100:c65d36&amp;height=160&amp;section=header&amp;text=Vani%20Sri%20Vuppuluri&amp;fontSize=40&amp;fontColor=fffaf0&amp;fontAlignY=48&amp;animation=fadeIn" width="100%" />
+</p>
+
+<h3 align="center">AI &amp; Data Science | Computer Science Graduate</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=17&amp;pause=1200&amp;color=C65D36&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+Intelligent+Solutions;Exploring+Agentic+AI+%26+Generative+AI;Data+Science+%7C+Machine+Learning+%7C+SQL;Connecting+Technology+with+Business+Problems" alt="Typing animation"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/VaniSri-04">
+    <img src="https://img.shields.io/badge/GitHub-VaniSri--04-292821?style=flat-square&amp;logo=github&amp;logoColor=white"/>
+  </a>
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Data%20Science-c65d36?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Currently-Learning-e9b949?style=flat-square"/>
 </p>
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-🎓 MBA student specializing in **Artificial Intelligence & Data Science** at **Lovely Professional University (2026–2028)**.
+Hello! I'm **Vani Sri Vuppuluri**, an aspiring AI professional with an academic background in Computer Science and a growing interest in Artificial Intelligence, Data Science and Business Analytics.
 
-💻 B.Tech graduate in **Computer Science and Engineering**.
-
-🚀 Interested in building practical AI applications that solve real-world business problems.
-
-🛰️ Previously worked on the **MahaAgriTech project at NRSC (ISRO)** as Technical Support Personnel.
-
-📊 Interested in the intersection of Artificial Intelligence, Business Analytics, and Technology.
-
-🤖 Currently exploring **Generative AI, RAG architectures, and Multi-Agent Systems**.
-
-🎯 Career Interests: AI Engineer | Agentic AI Engineer | Data Analyst | AI Product Management.
+- 🎓 Currently pursuing MBA in **Artificial Intelligence & Data Science** at Lovely Professional University (2026–2028).
+- 💻 B.Tech graduate in Computer Science and Engineering.
+- 🛰️ Previously worked with **NRSC (ISRO)** on the MahaAgriTech project.
+- 📊 Interested in applying AI and analytics to real-world business problems.
+- 🤖 Exploring Generative AI, RAG and Multi-Agent Systems.
+- 🎯 Career interests: AI Engineering, Agentic AI and Data Analytics.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-### Programming & Development
-<p>
-  <img src="https://skillicons.dev/icons?i=python,php,mysql,html,css,js,git,github,vscode"/>
-</p>
-
-### Data Science & AI
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-</p>
-
-### Databases & Analytics
+**Programming & Web Development**
 
 <p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Statistics-6C3483?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Data%20Visualization-E67E22?style=for-the-badge"/>
+  <img src="https://skillicons.dev/icons?i=python,php,html,css,js"/>
+</p>
+
+**AI, Machine Learning & Data Science**
+
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white"/>
+  <img src="https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white"/>
+</p>
+
+**Databases, Analytics & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode"/>
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&amp;logo=microsoftexcel&amp;logoColor=white"/>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 1. AI-Driven Early Warning System for Corporate Bankruptcy Prediction
+### 01 | AI-Driven Early Warning System for Corporate Bankruptcy Prediction
 
-An end-to-end machine learning project designed to identify potential corporate bankruptcy risks using financial indicators and historical company data.
+An end-to-end machine learning project that analyses financial indicators to identify potential corporate bankruptcy risks.
 
-- Analyses financial data from the UCI Polish Bankruptcy dataset.
-- Integrates Indian insolvency information from IBBI for descriptive analytics.
-- Compares machine learning models including Logistic Regression, Random Forest and XGBoost.
-- Uses SHAP for model interpretability.
-- Interactive analytics application built using Streamlit.
+- Uses the UCI Polish Bankruptcy dataset.
+- Integrates Indian insolvency records from IBBI for descriptive analytics.
+- Compares Logistic Regression, Random Forest and XGBoost.
+- Applies SHAP for model interpretability.
+- Includes an interactive Streamlit analytics application.
 
-**Tech:** Python | MySQL | XGBoost | Random Forest | SHAP | Streamlit
+**Technologies:** Python · MySQL · XGBoost · Random Forest · SHAP · Streamlit
 
-🔗 [View Project on GitHub](https://github.com/VaniSri-04/Corporate-Bankruptcy-Prediction)
+[View Repository →](https://github.com/VaniSri-04/Corporate-Bankruptcy-Prediction)
 
-### 2. USD/INR Exchange Rate & India Trade Analysis
+### 02 | USD/INR & India Trade Business Analytics
 
-A business analytics project studying the relationship between exchange rate movements and India's international trade performance.
+A statistical analysis of exchange rate movements and their relationship with India's exports, imports and trade balance.
 
-- Analyses USD/INR exchange rate trends.
-- Examines exports, imports and trade balance.
-- Uses statistical techniques and Excel-based analysis.
-- Focuses on interpreting economic trends and business implications.
+**Technologies:** Excel · Statistics · Business Analytics
 
-**Tech:** Excel | Statistics | Data Analysis
+[View Repository →](https://github.com/VaniSri-04/MGNM801-USD-INR-Business-Analytics)
 
-🔗 [View Project on GitHub](https://github.com/VaniSri-04/MGNM801-USD-INR-Business-Analytics)
+### 03 | Farm Learn Trade
 
-### 3. Farm Learn Trade
+A web-based platform designed to support agricultural learning and trading activities.
 
-A web application designed to support agricultural learning and trading activities.
+**Technologies:** PHP · MySQL · HTML · CSS
 
-- Provides an integrated platform for farming-related information.
-- Implements user-facing web functionality.
-- Uses a relational database for data management.
+[View Repository →](https://github.com/VaniSri-04/farm-learn-trade)
 
-**Tech:** PHP | MySQL | HTML | CSS
+### 04 | Air Quality Index Prediction
 
-🔗 [View Project on GitHub](https://github.com/VaniSri-04/farm-learn-trade)
+A machine learning project exploring air quality patterns and prediction using Random Forest and Decision Tree algorithms.
 
-### 4. Air Quality Index Prediction
+**Technologies:** Python · Machine Learning · Random Forest · Decision Tree
 
-A machine learning project focused on analysing air pollution patterns and predicting air quality levels.
+### 05 | Business Card Generator
 
-**Tech:** Python | Machine Learning | Random Forest | Decision Tree
+A group-based web development project for generating digital business cards.
 
-### 5. Business Card Generator
-
-A group project focused on generating digital business cards through a web-based application.
-
-**Tech:** PHP | MySQL | HTML | CSS
+**Technologies:** PHP · MySQL · HTML · CSS
 
 ---
 
-## 🔬 Currently Exploring
-
-- **Retrieval-Augmented Generation (RAG):** Building applications that retrieve relevant information from external knowledge sources.
-- **Multi-Agent AI Systems:** Exploring communication and collaboration between multiple AI agents.
-- **Generative AI:** Understanding LLM-powered applications and intelligent workflows.
-- **AI Engineering:** Moving from machine learning experiments towards practical AI applications.
-
----
-
-## 💼 Professional Experience
+## Professional Experience
 
 **National Remote Sensing Centre (NRSC) – ISRO**
 
-Technical Support Personnel | M/s SA India
+*Technical Support Personnel | M/s SA India*
 
 July 2025 – January 2026
 
 - Contributed to the MahaAgriTech project.
-- Worked on frontend-related development activities and UI improvements.
+- Worked on frontend development activities and UI improvements.
 - Implemented interface enhancements based on project requirements.
 
 **INV Technologies**
 
-Web Technologies Intern | April 2023 – June 2023
+*Web Technologies Intern*
 
-- Worked on web development activities.
-- Took responsibility as a team leader during the internship.
+April 2023 – June 2023
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VaniSri-04&show_icons=true&theme=transparent&hide_border=true&title_color=c65d36&icon_color=e9b949" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaniSri-04&layout=compact&theme=transparent&hide_border=true&title_color=c65d36" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=VaniSri-04&theme=transparent&hide_border=true&ring=c65d36&fire=e9b949&currStreakLabel=c65d36" alt="GitHub Streak"/>
-</p>
+- Participated in web development activities.
+- Took team leadership responsibilities during the internship.
 
 ---
 
-## 🤝 Let's Connect
+## Currently Exploring
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+| Area | Learning Focus |
+|---|---|
+| Generative AI | LLM-powered applications |
+| RAG | Retrieval-Augmented Generation |
+| Multi-Agent AI | Communication between multiple AI agents |
+| AI Engineering | Building practical AI-powered applications |
+
+---
+
+## Let's Connect
+
+I'm always interested in learning, collaborating and exploring opportunities in AI and Data Science.
+
+<p>
+  <a href="https://www.linkedin.com/in/vani-sri-577948269/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/>
   </a>
-  <a href="mailto:YOUR-EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="mailto:vuppulurivanisri@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-c65d36?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/>
   </a>
 </p>
 
-<p align="center">
-  <i>Learning continuously. Building meaningfully. Growing with AI.</i>
-</p>
+---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:713b3b,50:c65d36,100:e9b949&height=100&section=footer" width="100%"/>
+  <b>Learn. Build. Innovate.</b>
+  <br/>
+  <sub>Turning ideas into meaningful technology.</sub>
 </p>
